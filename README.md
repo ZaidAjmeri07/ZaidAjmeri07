@@ -24,18 +24,13 @@
 
 ## 👨‍💻 About Me
 
-```text
-{
-  "name":      "Ajmeri M Zaid",
-  "role":      "Full-Stack Developer (MERN) & Competitive Programmer",
-  "education": "B.Tech CSE @ Parul Institute of Engineering and Technology (2024-2028)",
-  "strengths": ["Data Structures & Algorithms", "REST APIs & Auth (JWT)", "React Dashboards", "AI API Integration"],
-  "now":       "Shipping full-stack projects and sharpening DSA in Java",
-  "seeking":   "SDE Internship"
-}
-```
-
----
+| | |
+|---|---|
+| 🎓 **Education** | B.Tech CSE @ Parul Institute of Engineering and Technology (2024–2028) |
+| 💼 **Role** | Full-Stack Developer (MERN) & Competitive Programmer |
+| ⚡ **Strengths** | DSA · REST APIs & JWT Auth · React Dashboards · AI API Integration |
+| 🔭 **Now** | Shipping full-stack projects and sharpening DSA in Java |
+| 🎯 **Seeking** | SDE Internship |
 
 ## 🚀 Featured Projects
 
