@@ -32,6 +32,10 @@
 | 🔭 **Now** | Shipping full-stack projects and sharpening DSA in Java |
 | 🎯 **Seeking** | SDE Internship |
 
+
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
