@@ -1,150 +1,342 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,14,20&amp;height=220&amp;section=header&amp;text=Zaid%20Ajmeri&amp;fontSize=64&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Full-Stack%20Developer%20%7C%20Problem%20Solver&amp;descAlignY=58&amp;descSize=20" alt="header" />
+<img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=0:020617,45:0E7490,100:7C3AED&amp;text=ZAID%20AJMERI&amp;fontSize=60&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=FULL-STACK%20DEVELOPER%20%7C%20PROBLEM%20SOLVER&amp;descAlignY=59&amp;descSize=17&amp;animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+full-stack+products+with+React+%26+Node;444%2B+DSA+problems+solved;CSE+%40+Parul+Institute+%7C+2028;Open+to+SDE+internships" alt="Typing intro" />
+<img alt="typing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=45&amp;lines=Full-Stack+Developer+%28MERN%29;444%2B+DSA+Problems+Solved;React+%C2%B7+Node+%C2%B7+MongoDB+%C2%B7+Gemini;Open+to+SDE+Internships" />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ZaidAjmeri07&amp;label=Profile%20Views&amp;color=7AA2F7&amp;style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Vadodara-Gujarat%2C%20India-1a1b27?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=7AA2F7" alt="Location" />
-  <img src="https://img.shields.io/badge/CGPA-8.58%2F10-1a1b27?style=for-the-badge" alt="CGPA" />
-</p>
+<br/>
 
-<p>
-  <a href="https://linkedin.com/in/m-zaid-ajmeri-b5346837a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:Zaidajmeri201@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/ZaidAjmeri201/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
-  <a href="https://codeforces.com/profile/zaidajmeri207"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="Codeforces" /></a>
-  <a href="https://codolio.com/profile/Mr.Z.201"><img src="https://img.shields.io/badge/Codolio-6C47FF?style=for-the-badge" alt="Codolio" /></a>
-</p>
+<a href="https://github.com/ZaidAjmeri07"><img src="https://img.shields.io/badge/GitHub-ZaidAjmeri07-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/m-zaid-ajmeri-b5346837a"><img src="https://img.shields.io/badge/LinkedIn-LET'S%20CONNECT-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/ZaidAjmeri201/"><img src="https://img.shields.io/badge/LeetCode-215%2B%20SOLVED-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
+<a href="https://codeforces.com/profile/zaidajmeri207"><img src="https://img.shields.io/badge/Codeforces-PROFILE-1F8ACB?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="Codeforces" /></a>
+<a href="https://codolio.com/profile/Mr.Z.201"><img src="https://img.shields.io/badge/Codolio-PROFILE-7C3AED?style=for-the-badge" alt="Codolio" /></a>
+<a href="mailto:Zaidajmeri201@gmail.com"><img src="https://img.shields.io/badge/Email-GET%20IN%20TOUCH-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ZaidAjmeri07&amp;style=for-the-badge&amp;color=0E7490&amp;label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/ZaidAjmeri07?style=for-the-badge&amp;color=7C3AED&amp;label=FOLLOWERS" alt="Followers" />
+<img src="https://img.shields.io/badge/DSA-444%2B%20PROBLEMS-0E7490?style=for-the-badge" alt="DSA" />
+<img src="https://img.shields.io/badge/CGPA-8.58%20%2F%2010-7C3AED?style=for-the-badge" alt="CGPA" />
+
+<br/><br/>
+
+**BUILD · SOLVE · SHIP · REPEAT**
+
+I build full-stack web apps with clean APIs and useful dashboards, and I sharpen my problem solving every day through DSA.
+
+<sub>
+<a href="#snapshot">Snapshot</a> ·
+<a href="#tech">Tech</a> ·
+<a href="#projects">Projects</a> ·
+<a href="#arena">Problem Solving</a> ·
+<a href="#analytics">Analytics</a> ·
+<a href="#certs">Certifications</a> ·
+<a href="#contact">Contact</a>
+</sub>
 
 </div>
 
----
-
-## 👨‍💻 About Me
-
-| | |
-|---|---|
-| 🎓 **Education** | B.Tech CSE @ Parul Institute of Engineering and Technology (2024–2028) |
-| 💼 **Role** | Full-Stack Developer (MERN) & Competitive Programmer |
-| ⚡ **Strengths** | DSA · REST APIs & JWT Auth · React Dashboards · AI API Integration |
-| 🔭 **Now** | Shipping full-stack projects and sharpening DSA in Java |
-| 🎯 **Seeking** | SDE Internship |
-
-
-
----
-
-## 🚀 Featured Projects
+<a id="snapshot"></a>
+## 🧭 Snapshot
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎯 <a href="https://company-board-prep.vercel.app/">Company Board Prep</a></h3>
-      <p>Placement preparation platform with company-specific coding, aptitude, and HR modules, plus personalized study plans generated with the Gemini API.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API" />
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" />
-      </p>
-      <a href="https://company-board-prep.vercel.app/"><b>▶ Live Demo</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💰 <a href="https://fin-ledger-fmc.vercel.app/">FinLedger</a></h3>
-      <p>Financial management system for small businesses to track clients, invoices, payments, and expenses, with automated invoice calculation, partial-payment workflows, and interactive dashboards.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Recharts-FF6384?style=flat-square" alt="Recharts" />
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" />
-      </p>
-      <a href="https://fin-ledger-fmc.vercel.app/"><b>▶ Live Demo</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔨 <a href="https://zaidajmeri07.github.io/Wack_A_Mole_Game/">Whack-A-Mole</a></h3>
-      <p>Vanilla JS browser game with randomized target spawns, real-time score tracking, and smooth DOM updates.</p>
-      <a href="https://zaidajmeri07.github.io/Wack_A_Mole_Game/"><b>▶ Play</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🃏 <a href="https://zaidajmeri07.github.io/Memory-Match-Game/">Memory Match</a></h3>
-      <p>Card-matching game built on custom state-machine logic for flips, move counts, and win validation.</p>
-      <a href="https://zaidajmeri07.github.io/Memory-Match-Game/"><b>▶ Play</b></a>
-    </td>
-  </tr>
+<tr>
+<td width="55%" valign="top">
+
+### Hey, I'm Zaid 👋
+
+I'm a Computer Science student at Parul Institute of Engineering and Technology. I like turning ideas into working products: React front ends, Node and Express back ends, MongoDB data models, and AI features through the Gemini API.
+
+- 🎓 **Education:** B.Tech CSE, 2024–2028
+- 📈 **CGPA:** 8.58 / 10
+- 🧩 **Problem solving:** 444+ DSA problems (215+ on LeetCode)
+- ⭐ **HackerRank:** 3-Star in Java and Problem Solving
+- 🚀 **Shipped:** two live full-stack apps with JWT auth
+- 👥 **Community:** Coding Club member, weekly DSA sessions and peer code reviews
+- 🎯 **Looking for:** SDE internship
+
+</td>
+<td width="45%" valign="top">
+
+<div align="center">
+
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" width="100%" alt="GitHub stats" />
+
+<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Top languages by commits" />
+<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Languages per repo" />
+
+</div>
+
+</td>
+</tr>
 </table>
 
----
+### 🔭 Right now
 
-## 🛠️ Tech Arsenal
-
-| | |
+| Focus | What I'm doing |
 |---|---|
-| **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white) |
-| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+| ⚙️ Full-stack | Building MERN apps with JWT auth, REST APIs, and data dashboards |
+| 🤖 AI | Integrating the Gemini API into real product features |
+| 🧠 DSA | Solving problems daily in Java on LeetCode and Codeforces |
+| 📦 Shipping | Deploying every project with a live demo and a clear README |
+
+<a id="tech"></a>
+## 🛠️ Tech Universe
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,c,python,js,react,nodejs,express,mongodb,mysql,tailwind,html,css,git,github,vscode,postman,vercel&amp;theme=dark&amp;perline=9" alt="Tech icons" />
+
+</div>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Languages**
+
+- Java
+- C
+- Python
+- JavaScript
+
+</td>
+<td width="33%" valign="top">
+
+**Web & APIs**
+
+- React
+- Node.js & Express.js
+- Tailwind CSS, HTML, CSS
+- REST APIs, JWT
+- Gemini API
+
+</td>
+<td width="33%" valign="top">
+
+**Data & Tools**
+
+- MongoDB
+- MySQL, Oracle SQL
+- Git & GitHub
+- VS Code
+- Recharts
+
+</td>
+</tr>
+</table>
 
 **Core CS:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
 
----
+<a id="projects"></a>
+## 🚀 Featured Builds
 
-## 🏆 Problem Solving
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| 🧩 DSA Problems | 💡 LeetCode | ⭐ HackerRank | 🎓 Certifications |
-|:---:|:---:|:---:|:---:|
-| **444+** | **215+** | **3-Star** Java & Problem Solving | **5** |
+### 🎯 Company Board Prep
+*Placement preparation platform*
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" />
+
+A full-stack platform where students practice company-specific coding, aptitude, and HR questions, with a personalized study plan.
+
+- Company-specific coding, aptitude, and HR practice modules
+- JWT authentication and question filter pipelines
+- Personalized study plans generated with the Gemini API
+
+**[▶ Live Demo](https://company-board-prep.vercel.app/)**
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 FinLedger
+*Financial management for small businesses*
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Recharts-FF6384?style=flat-square" alt="Recharts" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" />
+
+A financial management system for tracking clients, invoices, payments, and expenses in one place.
+
+- Automated invoice calculation
+- Partial-payment workflows
+- Interactive financial dashboards built with Recharts
+
+**[▶ Live Demo](https://fin-ledger-fmc.vercel.app/)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔨 Whack-A-Mole
+*Vanilla JavaScript game*
+
+Randomized target spawns, real-time score tracking, and smooth DOM updates, with no frameworks.
+
+**[▶ Play](https://zaidajmeri07.github.io/Wack_A_Mole_Game/)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🃏 Memory Match
+*State-machine card game*
+
+Custom state-machine logic for card flips, move counts, and win validation.
+
+**[▶ Play](https://zaidajmeri07.github.io/Memory-Match-Game/)**
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>📜 View certifications</b></summary>
+<summary><b>🧭 Company Board Prep: how it fits together</b></summary>
+
 <br/>
 
-- HackerRank: Java (Basic), Problem Solving (Basic), 2026
-- NPTEL: Computer Networks, 2026
-- IBM: Python, 2025
-- Pearson VUE: JavaScript, HTML & CSS, 2024
+```mermaid
+flowchart LR
+    U["Student"] --> C["React client"]
+    C --> A["Express API"]
+    A --> J{"JWT valid?"}
+    J -->|"yes"| F["Question filter pipeline"]
+    F --> D[("MongoDB")]
+    A --> G["Gemini API"]
+    G --> P["Personalized study plan"]
+```
 
 </details>
 
----
+<details>
+<summary><b>🧭 FinLedger: how it fits together</b></summary>
 
-## 📊 GitHub Analytics
+<br/>
+
+```mermaid
+flowchart LR
+    O["Business owner"] --> C["React client"]
+    C --> A["Express API with JWT auth"]
+    A --> I["Invoice calculation"]
+    I --> PP["Partial payment workflow"]
+    PP --> D[("MongoDB")]
+    D --> R["Recharts dashboards"]
+```
+
+</details>
+
+<a id="arena"></a>
+## 🏆 Problem Solving Arena
 
 <div align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" alt="Profile details" />
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per language" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" />
-  <br /><br />
-  <img src="https://streak-stats.demolab.com/?user=ZaidAjmeri07&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak" />
+
+<a href="https://leetcode.com/u/ZaidAjmeri201/"><img src="https://img.shields.io/badge/LEETCODE-215%2B%20SOLVED-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
+<a href="https://codeforces.com/profile/zaidajmeri207"><img src="https://img.shields.io/badge/CODEFORCES-ACTIVE-1F8ACB?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="Codeforces" /></a>
+<img src="https://img.shields.io/badge/HACKERRANK-3%20STAR%20JAVA%20%26%20PS-2EC866?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank" />
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/ZaidAjmeri201/"><img src="https://leetcard.jacoblin.cool/ZaidAjmeri201?theme=dark&amp;font=Fira%20Code&amp;ext=heatmap" width="80%" alt="LeetCode stats" /></a>
+
 </div>
 
----
+| Platform | Highlight |
+|---|---|
+| All platforms | 444+ DSA problems solved |
+| LeetCode | 215+ problems solved |
+| HackerRank | 3-Star in Java and in Problem Solving |
+| Coding Club | Weekly DSA sessions, peer code reviews, competitive programming strategy |
 
-## 🐍 Contribution Snake
+<a id="analytics"></a>
+## 📊 GitHub Analytics Lab
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaidAjmeri07/ZaidAjmeri07/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaidAjmeri07/ZaidAjmeri07/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ZaidAjmeri07/ZaidAjmeri07/output/github-snake.svg" />
-  </picture>
+
+<img width="48%" src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
+<img width="48%" src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
+
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=ZaidAjmeri07&amp;theme=transparent&amp;hide_border=true&amp;ring=2DD4BF&amp;fire=F59E0B&amp;currStreakLabel=2DD4BF" alt="Streak stats" />
+
 </div>
 
----
+### 🐍 Contribution Snake
 
 <div align="center">
 
-<h3>📫 Let's build something together</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaidAjmeri07/ZaidAjmeri07/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaidAjmeri07/ZaidAjmeri07/output/github-snake.svg" />
+  <img alt="Snake animation over the GitHub contribution graph" src="https://raw.githubusercontent.com/ZaidAjmeri07/ZaidAjmeri07/output/github-snake.svg" width="100%" />
+</picture>
 
-<a href="mailto:Zaidajmeri201@gmail.com"><img src="https://img.shields.io/badge/Reach_Out-Zaidajmeri201%40gmail.com-7AA2F7?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,14,20&amp;height=120&amp;section=footer" alt="footer" />
+### 🌌 3D Contribution Landscape
+
+<div align="center">
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="96%" alt="3D GitHub contribution landscape" />
+
+</div>
+
+<a id="certs"></a>
+## 📜 Certifications & Learning
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Programming & Problem Solving**
+
+- HackerRank: Java (Basic)
+- HackerRank: Problem Solving (Basic)
+- IBM: Python (2025)
+
+</td>
+<td width="50%" valign="top">
+
+**Web & Systems**
+
+- Pearson VUE: JavaScript, HTML & CSS (2024)
+- NPTEL: Computer Networks (2026)
+
+</td>
+</tr>
+</table>
+
+## 🎓 Education
+
+**Parul Institute of Engineering and Technology**, Vadodara, Gujarat
+B.Tech in Computer Science and Engineering · 2024–2028 · **CGPA 8.58 / 10**
+
+**Coursework:** Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks
+
+<a id="contact"></a>
+<div align="center">
+
+<img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&amp;height=150&amp;section=footer&amp;color=0:7C3AED,50:0E7490,100:020617" />
+
+### LET'S BUILD SOMETHING THAT MATTERS.
+
+Open to SDE internships, open-source collaboration, and hackathons.
+
+<a href="https://linkedin.com/in/m-zaid-ajmeri-b5346837a">LinkedIn</a> ·
+<a href="https://github.com/ZaidAjmeri07">GitHub</a> ·
+<a href="https://leetcode.com/u/ZaidAjmeri201/">LeetCode</a> ·
+<a href="mailto:Zaidajmeri201@gmail.com">Email</a>
+
+<sub>Designed with curiosity, built with consistency.</sub>
 
 </div>
